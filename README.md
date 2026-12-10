@@ -64,8 +64,8 @@ with one goal: **prevent damage before it happens** *(Schadensbekämpfung & Vors
 
 ## 📊 Stats
 
-![Kryux's GitHub stats](https://github-readme-stats.vercel.app/api?username=Kryuxxx&show_icons=true&theme=dark&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Kryuxxx&layout=compact&theme=dark&hide_border=true)
+![Kryux's GitHub stats](https://vercel.app)
+![Top languages](https://vercel.app)
 
 ---
 
